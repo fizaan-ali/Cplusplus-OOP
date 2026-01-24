@@ -28,6 +28,6 @@ int main(){
     return 0;
 }
 /*
-first of all tell me in any normal case we are using the return type of class but here we are referening the class using & and also i didn't also know about istream and ostream what are these and also you didn't use cin and cout anywhere instead you use in and out but in main you use those and also you are also referencing the things in the function parameter and also why are you declaring and most of all defining the friend functions inside the class isn't they are outside the function i don't know that
+first of all tell me in any normal case we are using the return type of class but here we are referencing the class using & and also i didn't also know about istream and ostream what are these and also you didn't use cin and cout anywhere instead you use in and out but in main you use those and also you are also referencing the things in the function parameter and also why are you declaring and most of all defining the friend functions inside the class isn't they are outside the function i don't know that
 and also we are calling this function (op overloading) with 2 function parameters and you see bcz in previous cases we have only one parameter and in body we use the calling object value and the parameter passed value you know what i'm saying 
 */

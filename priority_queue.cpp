@@ -6,8 +6,8 @@ int main(){
     priority_queue<int> pq; //default: largest value -> priority
     // priority_queue<int, vector<int>, greater<int>> // if we want smallest value to be the hightest priority
 
-    pq.push(3);
     pq.push(1);
+    pq.push(3);
     pq.push(10);
     pq.push(7);
 

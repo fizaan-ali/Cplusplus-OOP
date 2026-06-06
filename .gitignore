@@ -39,4 +39,25 @@
 
 # debug information files
 *.dwo
-*.vscode/
+
+# IDE and Editor
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Temporary files
+temp*
+tempCodeRunnerFile.*
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+
+# System
+.DS_Store
+node_modules/
+
